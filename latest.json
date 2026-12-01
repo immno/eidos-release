@@ -1,11 +1,11 @@
 {
-  "version": "0.1.3",
-  "tag": "v0.1.3",
-  "published_at": "2026-12-01T09:47:06Z",
-  "release_url": "https://github.com/immno/eidos-release/releases/tag/v0.1.3",
-  "asset_name": "Eidos-0.1.3-macos-arm64.zip",
-  "download_url": "https://github.com/immno/eidos-release/releases/download/v0.1.3/Eidos-0.1.3-macos-arm64.zip",
-  "sha256": "4bb438e29f4df420e780cfc41d6fd37990548387ef4a7fd679a7fdf3b28503e7",
-  "size_bytes": 317795546,
-  "notes": "Eidos v0.1.3：支持应用内一键下载、SHA-256 与签名强校验、原子替换（失败自动回滚）及自动重启更新（ADR-0126），并保留开发模式与无写权限目录的手动下载降级。"
+  "version": "0.1.4",
+  "tag": "v0.1.4",
+  "published_at": "2026-12-01T13:20:53Z",
+  "release_url": "https://github.com/immno/eidos-release/releases/tag/v0.1.4",
+  "asset_name": "Eidos-0.1.4-macos-arm64.zip",
+  "download_url": "https://github.com/immno/eidos-release/releases/download/v0.1.4/Eidos-0.1.4-macos-arm64.zip",
+  "sha256": "8698284d54cb44998d5748098631bafce913a065ce3c8ffb8a59f9b2f3599c52",
+  "size_bytes": 318045440,
+  "notes": "Eidos v0.1.4：重构本体图谱为 RDF 谓词投影隔离架构，新增 ABox Force+Combo 星图与 TBox CompactBox 水平树双视图、单 Canvas GPU 渲染（SDF 辉光、贝塞尔流光、LOD 与 Minimap）及右侧 Inspector 抽屉联动，并补全图谱接口的继承关系、说明与实例属性元数据。"
 }
