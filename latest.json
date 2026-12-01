@@ -1,11 +1,11 @@
 {
-  "version": "0.1.2",
-  "tag": "v0.1.2",
-  "published_at": "2026-12-01T08:54:37Z",
-  "release_url": "https://github.com/immno/eidos-release/releases/tag/v0.1.2",
-  "asset_name": "Eidos-0.1.2-macos-arm64.zip",
-  "download_url": "https://github.com/immno/eidos-release/releases/download/v0.1.2/Eidos-0.1.2-macos-arm64.zip",
-  "sha256": "4ac34aff91d8ade506e2ce69fbd87909dad76551ce6b8d4c8f0a371d826b445e",
-  "size_bytes": 317656144,
-  "notes": "Eidos v0.1.2：新增办公健康助手（节律引擎、系统空闲检测、IPC 持久化）、设置页 14 天健康统计分析与趋势图表、每 6 小时更新提醒选项，并同步更新第三方开源声明。"
+  "version": "0.1.3",
+  "tag": "v0.1.3",
+  "published_at": "2026-12-01T09:46:22Z",
+  "release_url": "https://github.com/immno/eidos-release/releases/tag/v0.1.3",
+  "asset_name": "Eidos-0.1.3-macos-arm64.zip",
+  "download_url": "https://github.com/immno/eidos-release/releases/download/v0.1.3/Eidos-0.1.3-macos-arm64.zip",
+  "sha256": "92c504e088d32beb9ce89674fedee7884a241cebec86499628ff2cccabc6cb19",
+  "size_bytes": 317795546,
+  "notes": "Eidos v0.1.3：支持应用内一键下载、SHA-256 与签名强校验、原子替换（失败自动回滚）及自动重启更新（ADR-0126），并保留开发模式与无写权限目录的手动下载降级。"
 }
