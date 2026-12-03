@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0",
-  "tag": "v0.2.0",
-  "published_at": "2026-12-02T03:20:42Z",
-  "release_url": "https://github.com/immno/eidos-release/releases/tag/v0.2.0",
-  "asset_name": "Eidos-0.2.0-macos-arm64.zip",
-  "download_url": "https://github.com/immno/eidos-release/releases/download/v0.2.0/Eidos-0.2.0-macos-arm64.zip",
-  "sha256": "2c9b26bca9927a4a362d96ae50dc600cd8743cec729b9e55e1515d2e16f2ce6b",
-  "size_bytes": 318876354,
-  "notes": "Eidos v0.2.0：完成双层执行架构与智能体内核升级（ADR-0127~0132）——将 pde-autoloop 重命名为 pde-orchestrator 并新增多 Agent 任务图、信号、收件箱边界与实时槽位投影；新增零 I/O 内层执行内核 pde-harness 与双协议 ModelAgent；加固外部进程 JSONL 帧解析、优雅停机与结构化故障证据；拆分模块化内置工具套件（截断落盘、文件变更队列与模糊编辑）；新增 OpenAI Responses API、上下文溢出检测与瞬态重试策略，以及上下文自动压缩与有界溢出恢复能力。"
+  "version": "0.2.1",
+  "tag": "v0.2.1",
+  "published_at": "2026-12-03T05:17:56Z",
+  "release_url": "https://github.com/immno/eidos-release/releases/tag/v0.2.1",
+  "asset_name": "Eidos-0.2.1-macos-arm64.zip",
+  "download_url": "https://github.com/immno/eidos-release/releases/download/v0.2.1/Eidos-0.2.1-macos-arm64.zip",
+  "sha256": "c4ea9f227dace48ba5a81be3f5b09e37197f6cc0d3d6b77478c6bb08af63461c",
+  "size_bytes": 319589243,
+  "notes": "Improves dictation and meeting workflows, adds automation archiving, and updates the forward-only journal record validation."
 }
