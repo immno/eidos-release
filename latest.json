@@ -1,11 +1,11 @@
 {
-  "version": "0.3.1",
-  "tag": "v0.3.1",
-  "published_at": "2026-12-06T08:56:38Z",
-  "release_url": "https://github.com/immno/eidos-release/releases/tag/v0.3.1",
-  "asset_name": "Eidos-0.3.1-macos-arm64.zip",
-  "download_url": "https://github.com/immno/eidos-release/releases/download/v0.3.1/Eidos-0.3.1-macos-arm64.zip",
-  "sha256": "b88b6514c805826c778e9c03f7bff321761808e3a7afeecb2adf5f580b589931",
-  "size_bytes": 433775233,
-  "notes": "## 更新内容\n\n- **跨版本升级兼容加固（`Eidos-desktop` / `Eidos`）**：\n  - 应用内更新器校验改用显式白名单（兼容 `Eidos-desktop` / `eidos-desktop` 与 `Eidos` / `eidos`）并校验核心可执行文件齐全；\n  - 桌面端启动时加固旧版后台守护进程识别与回收（兼容 Finder 手动覆盖移入废纸篓及 APFS 大小写差异）；\n  - 应用内原子替换完成后尽力刷新 macOS LaunchServices 缓存（`lsregister -f`）。\n- **业务图谱渲染优化**：图谱与布局快照改为 `Arc` 零克隆共享，并为文字塑形与 ABox/TBox 节点边绘制补齐 `WorldViewport` 视口裁剪。\n\n> **升级提示**：若当前运行 `v0.2.1` 及更早版本，由于旧版更新器硬编码校验小写主程序名 `eidos-desktop`，请点击设置页「手动下载」下载本版本 `.zip` 并解压覆盖 `/Applications/Eidos.app`（首次打开新版时将自动回收旧后台进程并完成数据目录迁移）；已运行 `v0.3.0` 的用户可直接在应用内一键更新。"
+  "version": "0.3.2",
+  "tag": "v0.3.2",
+  "published_at": "2026-12-06T12:58:23Z",
+  "release_url": "https://github.com/immno/eidos-release/releases/tag/v0.3.2",
+  "asset_name": "Eidos-0.3.2-macos-arm64.zip",
+  "download_url": "https://github.com/immno/eidos-release/releases/download/v0.3.2/Eidos-0.3.2-macos-arm64.zip",
+  "sha256": "0a3281bc587617dd9d1523d2b12d48751629d49c74edb7ad44857466791d6da2",
+  "size_bytes": 434127872,
+  "notes": "- 桌面端交互与排版：支持全局字号缩放并同步终端网格；全页面关键文本支持拖拽划选复制（含会议纪要/转写一键复制）；通知弹窗紧凑化与自适应高度；对话输入框支持粘贴剪贴板图片与文件\n- 内置终端与工作区体验：重构终端支持原生中文输入法（IME）、鼠标选区与复制、图片/文件粘贴、Shift+Enter 与 TUI/快捷键适配；按项目独立持久化终端与底部工具栏高度；优化多项目共享标签页、文件树缩进/悬浮提示/拖拽移动、编辑器相关知识图谱抽屉开关与查找框焦点\n- 会议录音与系统诊断：新增会议录音暂停/恢复与休眠唤醒断流自动恢复机制；新增滚动日志文件、设置页系统日志查看器与只读 MCP 工具 eidos.read_system_logs；Agent 执行步骤支持展开查看完整入参与多行输出\n- 稳定性修复：加固应用内自动更新日志与重启重试逻辑、兼容旧版日志重放与历史看板清单，修复看板实时同步与对话错误横幅重试问题"
 }
