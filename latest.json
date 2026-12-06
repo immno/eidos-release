@@ -1,11 +1,11 @@
 {
-  "version": "0.3.0",
-  "tag": "v0.3.0",
-  "published_at": "2026-12-06T08:08:13Z",
-  "release_url": "https://github.com/immno/eidos-release/releases/tag/v0.3.0",
-  "asset_name": "Eidos-0.3.0-macos-arm64.zip",
-  "download_url": "https://github.com/immno/eidos-release/releases/download/v0.3.0/Eidos-0.3.0-macos-arm64.zip",
-  "sha256": "9f3afdb81205aa070f34a5eb8420b249507b361c80c6fcbd876ef7a822f3d406",
-  "size_bytes": 433809917,
-  "notes": "Eidos v0.3.0：完成 Phase 6 技能/MCP 插件与全局代理、内置业务图谱能力以及四阶段架构与内存深度优化（ADR-0133）——新增技能管理、A2UI 可配置 MCP 插件、进程命名与全局网络代理；新增内置 business-graph 技能与 graph_traverse MCP 工具并优化本体/知识核心；完成核心 crate 净化与模块拆分（拆分 library.rs 与 rpc/reply.rs、退役旧版 /artifact-view HTML 端点、消除双重 IPC 序列化）；大幅优化桌面端与守护进程内存和空闲功耗（修复标签页与订阅泄漏、新增有界 GPU 图片缓存与 eidos-img:// 本地图片协议、消除空闲 DisplayLink 唤醒与图谱 60Hz 轮询、复用只读 Git Diff 编辑器、共享 Turso 引擎与 Jieba 词典、合并 FSEvents 并限制阻塞线程池）。"
+  "version": "0.3.1",
+  "tag": "v0.3.1",
+  "published_at": "2026-12-06T08:56:38Z",
+  "release_url": "https://github.com/immno/eidos-release/releases/tag/v0.3.1",
+  "asset_name": "Eidos-0.3.1-macos-arm64.zip",
+  "download_url": "https://github.com/immno/eidos-release/releases/download/v0.3.1/Eidos-0.3.1-macos-arm64.zip",
+  "sha256": "b88b6514c805826c778e9c03f7bff321761808e3a7afeecb2adf5f580b589931",
+  "size_bytes": 433775233,
+  "notes": "## 更新内容\n\n- **跨版本升级兼容加固（`Eidos-desktop` / `Eidos`）**：\n  - 应用内更新器校验改用显式白名单（兼容 `Eidos-desktop` / `eidos-desktop` 与 `Eidos` / `eidos`）并校验核心可执行文件齐全；\n  - 桌面端启动时加固旧版后台守护进程识别与回收（兼容 Finder 手动覆盖移入废纸篓及 APFS 大小写差异）；\n  - 应用内原子替换完成后尽力刷新 macOS LaunchServices 缓存（`lsregister -f`）。\n- **业务图谱渲染优化**：图谱与布局快照改为 `Arc` 零克隆共享，并为文字塑形与 ABox/TBox 节点边绘制补齐 `WorldViewport` 视口裁剪。\n\n> **升级提示**：若当前运行 `v0.2.1` 及更早版本，由于旧版更新器硬编码校验小写主程序名 `eidos-desktop`，请点击设置页「手动下载」下载本版本 `.zip` 并解压覆盖 `/Applications/Eidos.app`（首次打开新版时将自动回收旧后台进程并完成数据目录迁移）；已运行 `v0.3.0` 的用户可直接在应用内一键更新。"
 }
