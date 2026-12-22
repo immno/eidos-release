@@ -1,0 +1,25 @@
+{
+  "version": "0.7.1",
+  "tag": "v0.7.1",
+  "published_at": "2026-12-22T09:20:24.735803+00:00",
+  "release_url": "https://github.com/immno/eidos-release/releases/tag/v0.7.1",
+  "platforms": {
+    "macos-arm64": {
+      "asset_name": "Eidos-0.7.1-macos-arm64.zip",
+      "download_url": "https://github.com/immno/eidos-release/releases/download/v0.7.1/Eidos-0.7.1-macos-arm64.zip",
+      "sha256": "c36ae59724307e22cd02ff418c4ba35188f79363f63858c3fd93a05a2ff7c1e1",
+      "size_bytes": 469473167
+    },
+    "windows-x64": {
+      "asset_name": "Eidos-0.7.1-windows-amd64.zip",
+      "download_url": "https://github.com/immno/eidos-release/releases/download/v0.7.1/Eidos-0.7.1-windows-amd64.zip",
+      "sha256": "a3605f5c469d42fca4db9a0f6948451a6a5a6e1e2076a8aad9eff1c460bdc70a",
+      "size_bytes": 380058943
+    }
+  },
+  "asset_name": "Eidos-0.7.1-macos-arm64.zip",
+  "download_url": "https://github.com/immno/eidos-release/releases/download/v0.7.1/Eidos-0.7.1-macos-arm64.zip",
+  "sha256": "c36ae59724307e22cd02ff418c4ba35188f79363f63858c3fd93a05a2ff7c1e1",
+  "size_bytes": 469473167,
+  "notes": "- 新增事项会话绑定与可视化 Playbook 编排：事务内持久化会话意图并按代次隔离会话；可视化构建器与 YAML 共用定义源，新增运行态视图实时流式展示当前执行 Worker 并按事项 ID 恢复标签页\n- 强化 Playbook 所有者控制与主控边界：待办变更增加版本守卫，保留派发尝试历史并分离对账与审批重发；主控限定固定内置模型、只读工作区与单实例作用域\n- 新增世界恢复隔离与存储升级：数据库迁移至 v12、日志升级至 v21（保留旧版升级与重放，降级须使用完整世界备份），恢复旧备份时自动隔离未决 Playbook 尝试、废止待审批项并停用计划\n- 修复自建 GitLab 缺失 Release 返回 403 时的发布校验、Windows 本地打包环境保留及 macOS 交叉编译 `rc.exe` 绝对路径解析"
+}
