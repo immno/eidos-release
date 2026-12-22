@@ -1,11 +1,19 @@
 {
-  "version": "0.3.2",
-  "tag": "v0.3.2",
-  "published_at": "2026-12-06T12:58:23Z",
-  "release_url": "https://github.com/immno/eidos-release/releases/tag/v0.3.2",
-  "asset_name": "Eidos-0.3.2-macos-arm64.zip",
-  "download_url": "https://github.com/immno/eidos-release/releases/download/v0.3.2/Eidos-0.3.2-macos-arm64.zip",
-  "sha256": "0a3281bc587617dd9d1523d2b12d48751629d49c74edb7ad44857466791d6da2",
-  "size_bytes": 434127872,
-  "notes": "- 桌面端交互与排版：支持全局字号缩放并同步终端网格；全页面关键文本支持拖拽划选复制（含会议纪要/转写一键复制）；通知弹窗紧凑化与自适应高度；对话输入框支持粘贴剪贴板图片与文件\n- 内置终端与工作区体验：重构终端支持原生中文输入法（IME）、鼠标选区与复制、图片/文件粘贴、Shift+Enter 与 TUI/快捷键适配；按项目独立持久化终端与底部工具栏高度；优化多项目共享标签页、文件树缩进/悬浮提示/拖拽移动、编辑器相关知识图谱抽屉开关与查找框焦点\n- 会议录音与系统诊断：新增会议录音暂停/恢复与休眠唤醒断流自动恢复机制；新增滚动日志文件、设置页系统日志查看器与只读 MCP 工具 eidos.read_system_logs；Agent 执行步骤支持展开查看完整入参与多行输出\n- 稳定性修复：加固应用内自动更新日志与重启重试逻辑、兼容旧版日志重放与历史看板清单，修复看板实时同步与对话错误横幅重试问题"
+  "version": "0.7.0",
+  "tag": "v0.7.0",
+  "published_at": "2026-12-22T01:30:50.702793+00:00",
+  "release_url": "https://github.com/immno/eidos-release/releases/tag/v0.7.0",
+  "platforms": {
+    "macos-arm64": {
+      "asset_name": "Eidos-0.7.0-macos-arm64.zip",
+      "download_url": "https://github.com/immno/eidos-release/releases/download/v0.7.0/Eidos-0.7.0-macos-arm64.zip",
+      "sha256": "ebfa590efb792a908d246a606a55e25e0bf27c08291eb4292c4a080e67e0c696",
+      "size_bytes": 467286979
+    }
+  },
+  "asset_name": "Eidos-0.7.0-macos-arm64.zip",
+  "download_url": "https://github.com/immno/eidos-release/releases/download/v0.7.0/Eidos-0.7.0-macos-arm64.zip",
+  "sha256": "ebfa590efb792a908d246a606a55e25e0bf27c08291eb4292c4a080e67e0c696",
+  "size_bytes": 467286979,
+  "notes": "- 新增 Windows x86_64 桌面与守护进程双平台支持（原生安全原语、窗口图标与元数据、原生标题栏按钮、锁定 GPUI DXBC 着色器基线及双端打包校验）\n- 新增 GitLab + GitHub 双源分发与 GitHub 渠道独立无字母三面光棱晶体品牌图标\n- 新增 8 家主流 CLI Provider 适配器与设置页 Provider 列表\n- 新增 workbench shutdown 优雅退出已有守护进程，并按宿主平台解析桌面快捷键"
 }
