@@ -1,0 +1,25 @@
+{
+  "version": "0.8.0",
+  "tag": "v0.8.0",
+  "published_at": "2026-12-24T00:59:29.751758+00:00",
+  "release_url": "https://github.com/immno/eidos-release/releases/tag/v0.8.0",
+  "platforms": {
+    "macos-arm64": {
+      "asset_name": "Eidos-0.8.0-macos-arm64.zip",
+      "download_url": "https://github.com/immno/eidos-release/releases/download/v0.8.0/Eidos-0.8.0-macos-arm64.zip",
+      "sha256": "4f6fb46e5e05769a2a35c29c2da9333b11427cbee8dceccdb5ad8aedbfb33989",
+      "size_bytes": 475386814
+    },
+    "windows-x64": {
+      "asset_name": "Eidos-0.8.0-windows-amd64.zip",
+      "download_url": "https://github.com/immno/eidos-release/releases/download/v0.8.0/Eidos-0.8.0-windows-amd64.zip",
+      "sha256": "2ca578ec80653a8d617b43a72897a88322f39fe4b8106404c280737006297feb",
+      "size_bytes": 383288995
+    }
+  },
+  "asset_name": "Eidos-0.8.0-macos-arm64.zip",
+  "download_url": "https://github.com/immno/eidos-release/releases/download/v0.8.0/Eidos-0.8.0-macos-arm64.zip",
+  "sha256": "4f6fb46e5e05769a2a35c29c2da9333b11427cbee8dceccdb5ad8aedbfb33989",
+  "size_bytes": 475386814,
+  "notes": "Eidos v0.8.0\n\n- 新增个人库 WebDAV 与 S3 同步：在实时授权下同步个人知识库，提供配置与冲突预览；在列表不完整、云占位文件与条件写入失败时保留双侧内容，并隔离恢复与派发\n- 完善任务与 Playbook 工作台：共享四列任务视图并在事务内守卫关联移动，持久化任务关系、稍后提醒与幂等分派并支持分页详情；Playbook 字段类型化编辑与共享可滚动弹窗；统一 Agent 导航、运行证据过期与运行统计\n- 完善本体类型历史与实例迁移：保留实体类型历史并支持离线完整备份，单条与批量改型共享校验与导入谱系，实例迁移须所有者复核并重新核对派发权限\n- 改进 Markdown 与评审体验：多行单元格与列表标记支持 Markdown 源码编辑（含受守卫会话、Escape 丢弃与可逆续行），知识评审分页、类型化图谱标签、Markdown 控件命中前测量\n- 强化世界档案与 Git 边界：迁移前校验单一冷档案并支持 v12/v13 恢复至新根目录，独立限定 Git 传输、清理、取消与控制台输出，自动命名未命名会议\n- 模型选择在认领时固定并共享桌面模型选择器；存储结构升级至 v15（实体类型历史 v13、会议来源 v14、任务关系 v15），日志结构升级至 v22\n- 修复弹窗截屏就绪时机、完全访问警示与表单空态，并合并 Playbook 评审与定稿步骤"
+}
