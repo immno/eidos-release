@@ -1,25 +1,25 @@
 {
-  "version": "0.8.1",
-  "tag": "v0.8.1",
-  "published_at": "2026-12-25T03:57:00.298576+00:00",
-  "release_url": "https://github.com/immno/eidos-release/releases/tag/v0.8.1",
+  "version": "0.8.2",
+  "tag": "v0.8.2",
+  "published_at": "2026-12-25T10:55:44.119332+00:00",
+  "release_url": "https://github.com/immno/eidos-release/releases/tag/v0.8.2",
   "platforms": {
     "macos-arm64": {
-      "asset_name": "Eidos-0.8.1-macos-arm64.zip",
-      "download_url": "https://github.com/immno/eidos-release/releases/download/v0.8.1/Eidos-0.8.1-macos-arm64.zip",
-      "sha256": "4c6c088ec4bfd1eef777160d3b6ec936fc9e17173a533a47ef23ca7250fcb9f6",
-      "size_bytes": 472679040
+      "asset_name": "Eidos-0.8.2-macos-arm64.zip",
+      "download_url": "https://github.com/immno/eidos-release/releases/download/v0.8.2/Eidos-0.8.2-macos-arm64.zip",
+      "sha256": "84e747f1a961c9f3a0d9e120d31a65ea6352e579b7524add740b763b4ae887c8",
+      "size_bytes": 474285102
     },
     "windows-x64": {
-      "asset_name": "Eidos-0.8.1-windows-amd64.zip",
-      "download_url": "https://github.com/immno/eidos-release/releases/download/v0.8.1/Eidos-0.8.1-windows-amd64.zip",
-      "sha256": "08dc9376d9769f31f03a637f80b4ac1b40f0c11e14fbff3ea9bcdc6e4884a7be",
-      "size_bytes": 383789149
+      "asset_name": "Eidos-0.8.2-windows-amd64.zip",
+      "download_url": "https://github.com/immno/eidos-release/releases/download/v0.8.2/Eidos-0.8.2-windows-amd64.zip",
+      "sha256": "8b8efc65b86c6393904bc17c71d370d58a8929657a1eb7ba5f413f5f20b22f47",
+      "size_bytes": 384170908
     }
   },
-  "asset_name": "Eidos-0.8.1-macos-arm64.zip",
-  "download_url": "https://github.com/immno/eidos-release/releases/download/v0.8.1/Eidos-0.8.1-macos-arm64.zip",
-  "sha256": "4c6c088ec4bfd1eef777160d3b6ec936fc9e17173a533a47ef23ca7250fcb9f6",
-  "size_bytes": 472679040,
-  "notes": "Eidos v0.8.1\n\n- 聊天上下文提及与追问闭环：修复聊天 `+` 提及仅发标题未带正文的问题，发送与 `wb.steer` 均按需物化库文件、知识对象、会话/任务与会议纪要正文；Ask 卡片支持 Markdown 表格渲染与更清晰的回复输入区，历史问答在时间线持续保留，并与事项 `needs_you` 状态双向联动\n- 模型配置与聊天交互升级：新增显式默认视觉模型设置，支持外部供应商展开模型列表并按模型启停；提供 9 套彩色供应商图标、双栏模型选择器与统一底部发送栏，精简聊天侧边栏并将 Bot 入口归并至 Agents\n- 本体迁移与文档/弹窗体验修复：修复 MCP 删除未连边对象/关系类型被历史关系阻断及显式删除属性失败的问题；保持文档/PDF 滚动位置并在切回窗口时恢复焦点，任务中心新建待办与提醒弹窗提升至全局层并修正紧凑排版\n- macOS 固定证书签名优化：未配置 Apple Developer ID 时默认改用固定本地证书（`~/.eidos-signing`）签名并在签名后重建守护进程角色硬链接，确保版本升级后 macOS 屏幕录制、系统录音与麦克风等 TCC 权限持续有效"
+  "asset_name": "Eidos-0.8.2-macos-arm64.zip",
+  "download_url": "https://github.com/immno/eidos-release/releases/download/v0.8.2/Eidos-0.8.2-macos-arm64.zip",
+  "sha256": "84e747f1a961c9f3a0d9e120d31a65ea6352e579b7524add740b763b4ae887c8",
+  "size_bytes": 474285102,
+  "notes": "Eidos v0.8.2\n\n- 任务中心重构与双栏详情页：统一列表与看板条目点击体验，支持子任务树嵌套展开、四列看板顶部对齐与八维可搜索二级筛选弹层（含分层 Escape 关闭）；重构双栏任务详情页，支持标题/备注/子任务/标签与右侧状态、优先级、负责人、项目、截止与提醒的就地版本化编辑、关联事项摘要与活动时间线筛选\n- Agents 中心结构化表格升级：全部/我的 Agent、执行器、分组与统计五个视图升级为结构化数据表与紧凑列宽布局，新增顶部关键词搜索、状态与执行器筛选及排序工具栏，以可读名称替代原始执行器 ID，并支持直接行点击与独立操作菜单\n- 全局弹窗与模块体验一致性收口：连接器、技能、自动化历史及本体改型/类型/属性/关系弹窗统一迁移至顶层全局模态宿主并支持下拉选择与中文变更预览；技能浏览卡片支持就地开关切换，设置 7 个子页统一标题与中文文案，会议行操作收口为尾部溢出菜单\n- 协议与守护进程投影增强：扩展 `wb.todo.list` 与详情接口的任务关系类型及关联事项摘要投影，补充 `wb.agent.overview` 的执行器/模型名称、技能与连接器数量及最近活跃时间等向后兼容字段"
 }
