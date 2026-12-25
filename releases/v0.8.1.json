@@ -1,0 +1,25 @@
+{
+  "version": "0.8.1",
+  "tag": "v0.8.1",
+  "published_at": "2026-12-25T03:57:00.298576+00:00",
+  "release_url": "https://github.com/immno/eidos-release/releases/tag/v0.8.1",
+  "platforms": {
+    "macos-arm64": {
+      "asset_name": "Eidos-0.8.1-macos-arm64.zip",
+      "download_url": "https://github.com/immno/eidos-release/releases/download/v0.8.1/Eidos-0.8.1-macos-arm64.zip",
+      "sha256": "4c6c088ec4bfd1eef777160d3b6ec936fc9e17173a533a47ef23ca7250fcb9f6",
+      "size_bytes": 472679040
+    },
+    "windows-x64": {
+      "asset_name": "Eidos-0.8.1-windows-amd64.zip",
+      "download_url": "https://github.com/immno/eidos-release/releases/download/v0.8.1/Eidos-0.8.1-windows-amd64.zip",
+      "sha256": "08dc9376d9769f31f03a637f80b4ac1b40f0c11e14fbff3ea9bcdc6e4884a7be",
+      "size_bytes": 383789149
+    }
+  },
+  "asset_name": "Eidos-0.8.1-macos-arm64.zip",
+  "download_url": "https://github.com/immno/eidos-release/releases/download/v0.8.1/Eidos-0.8.1-macos-arm64.zip",
+  "sha256": "4c6c088ec4bfd1eef777160d3b6ec936fc9e17173a533a47ef23ca7250fcb9f6",
+  "size_bytes": 472679040,
+  "notes": "Eidos v0.8.1\n\n- 聊天上下文提及与追问闭环：修复聊天 `+` 提及仅发标题未带正文的问题，发送与 `wb.steer` 均按需物化库文件、知识对象、会话/任务与会议纪要正文；Ask 卡片支持 Markdown 表格渲染与更清晰的回复输入区，历史问答在时间线持续保留，并与事项 `needs_you` 状态双向联动\n- 模型配置与聊天交互升级：新增显式默认视觉模型设置，支持外部供应商展开模型列表并按模型启停；提供 9 套彩色供应商图标、双栏模型选择器与统一底部发送栏，精简聊天侧边栏并将 Bot 入口归并至 Agents\n- 本体迁移与文档/弹窗体验修复：修复 MCP 删除未连边对象/关系类型被历史关系阻断及显式删除属性失败的问题；保持文档/PDF 滚动位置并在切回窗口时恢复焦点，任务中心新建待办与提醒弹窗提升至全局层并修正紧凑排版\n- macOS 固定证书签名优化：未配置 Apple Developer ID 时默认改用固定本地证书（`~/.eidos-signing`）签名并在签名后重建守护进程角色硬链接，确保版本升级后 macOS 屏幕录制、系统录音与麦克风等 TCC 权限持续有效"
+}
