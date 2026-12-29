@@ -1,0 +1,25 @@
+{
+  "version": "0.9.0",
+  "tag": "v0.9.0",
+  "published_at": "2026-12-29T02:16:12.355809+00:00",
+  "release_url": "https://github.com/immno/eidos-release/releases/tag/v0.9.0",
+  "platforms": {
+    "macos-arm64": {
+      "asset_name": "Eidos-0.9.0-macos-arm64.zip",
+      "download_url": "https://github.com/immno/eidos-release/releases/download/v0.9.0/Eidos-0.9.0-macos-arm64.zip",
+      "sha256": "3703ea1010ac7c93156c5cea37ec8d220ebdd5f684d8afef8ab4bd2a0d74faf2",
+      "size_bytes": 497801754
+    },
+    "windows-x64": {
+      "asset_name": "Eidos-0.9.0-windows-amd64.zip",
+      "download_url": "https://github.com/immno/eidos-release/releases/download/v0.9.0/Eidos-0.9.0-windows-amd64.zip",
+      "sha256": "6a46ce8d0644447a1475e9382f9fa82041daf30ebd6d5b7e5c7d7fdc368d82df",
+      "size_bytes": 399721438
+    }
+  },
+  "asset_name": "Eidos-0.9.0-macos-arm64.zip",
+  "download_url": "https://github.com/immno/eidos-release/releases/download/v0.9.0/Eidos-0.9.0-macos-arm64.zip",
+  "sha256": "3703ea1010ac7c93156c5cea37ec8d220ebdd5f684d8afef8ab4bd2a0d74faf2",
+  "size_bytes": 497801754,
+  "notes": "Eidos v0.9.0\n\n- 全链路会话与执行器体验升级：支持同会话跨 Provider/模型无缝切换与确定性上下文交接、Provider 动态模型探测与 11 枚官方品牌 SVG 图标、回合中断分层与两阶段重启安全续跑及 Unknown 核对/重试横幅，并完善终端 URL 点击、CJK 选区对齐与待办弹窗粘贴隔离\n- 统一空间模型、同步加固与 MCP 服务暴露：以 Space 模型统一对话、任务与资料区的本地 / WebDAV / S3 工作区及按需远程缓存，加固 WebDAV/S3 同步与三选一冲突对比弹窗；新增本地回环 Streamable HTTP MCP 服务、OAuth 2.1/静态密钥与设置管理页，以及默认关闭的后台自动更新与左栏就绪角标浮层\n- 目标与 OKR 全栈落地：升级 World v17 / Journal v24 与 core 0.4.0 目标本体，新增目标 WorkMap、两栏目标详情页、KR 与工作挂靠、每周/即时复盘草稿审改发布、对话目标引用交接以及 6 项默认关闭的 Owner 目标 MCP 工具\n- 资料区监听与 Markdown 编辑器重塑：支持点目录监听与同步规则隔离、目录树增量重读、旧版 Markdown 原文保真与显式转换，重塑实时预览选区投影、嵌套块与任务勾选、写作命令与 URL 粘贴、双链/块补全及右侧大纲视口\n- 桌面 UI 体系统一与双渠道品牌收敛：落地 ADR-0149 浅色令牌、原处脱敏可拖选复制与零存量 `dialog_shell`/`present_dialog` 全局弹窗托管，接入 GitHub 渠道独立品牌资源并完成 Windows x64 交叉编译检查修复"
+}
